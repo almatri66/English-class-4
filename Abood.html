@@ -1,0 +1,349 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قواعد اللغة الإنجليزية - الصف الرابع (Look 4)</title>
+    <!-- تحميل خطي Cairo للعربية و Plus Jakarta Sans للإنجليزية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- تحميل Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- تحميل أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* إعداد الخط الأساسي والاتجاه العام للصفحة */
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        /* تنسيق النصوص الإنجليزية المفردة */
+        .en-text {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+        /* بطاقة مثال الجملة مع الترجمة */
+        .example-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-right: 4px solid #4f46e5;
+            border-radius: 0.875rem;
+            padding: 0.75rem 1rem;
+        }
+        .example-en {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            direction: ltr;
+            text-align: left;
+            font-weight: 700;
+            color: #0f172a;
+            font-size: 0.95rem;
+        }
+        .example-ar {
+            direction: rtl;
+            text-align: right;
+            color: #475569;
+            font-size: 0.82rem;
+            margin-top: 0.25rem;
+            font-weight: 600;
+        }
+        /* قائمة تحويل الكلمات بشكل عمودي مع الأسهم */
+        .word-step-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+        .word-step-item {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-right: 4px solid #0284c7;
+            border-radius: 0.75rem;
+            padding: 0.5rem 0.75rem;
+        }
+        .word-step-flow {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            direction: ltr;
+            text-align: left;
+            font-weight: 800;
+            color: #0f172a;
+            font-size: 0.88rem;
+        }
+        .word-step-ar {
+            direction: rtl;
+            text-align: right;
+            color: #475569;
+            font-size: 0.78rem;
+            font-weight: 600;
+            margin-top: 0.15rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+
+    <!-- ==================== الشريط العلوي ==================== -->
+    <header class="sticky top-0 z-30 bg-gradient-to-l from-indigo-950 via-indigo-900 to-slate-900 text-white shadow-lg border-b border-indigo-700/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="text-center md:text-right">
+                <span class="inline-block bg-amber-400 text-slate-950 text-xs font-black px-3 py-1 rounded-full mb-1">
+                    مملكة البحرين • الصف الرابع (Look 4)
+                </span>
+                <h1 class="text-xl sm:text-2xl font-black tracking-tight">
+                    شرح القواعد التفاعلي واختبارات الفهم
+                </h1>
+            </div>
+
+            <nav class="flex flex-wrap items-center justify-center gap-2">
+                <a href="#past-simple-section" class="bg-white/10 hover:bg-white/20 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition">
+                    الماضي البسيط
+                </a>
+                <a href="#y-rule-section" class="bg-white/10 hover:bg-white/20 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition">
+                    قاعدة حرف (Y)
+                </a>
+                <a href="#irregular-verbs-section" class="bg-white/10 hover:bg-white/20 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition">
+                    الأفعال الشاذة
+                </a>
+                <a href="#can-could-section" class="bg-white/10 hover:bg-white/20 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition">
+                    Can / Can't / Could
+                </a>
+                <button type="button" onclick="openInteractiveComprehensionQuiz('grammar')" class="bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-black px-4 py-2 rounded-xl text-xs sm:text-sm transition shadow flex items-center gap-1.5 cursor-pointer">
+                    <i class="fa-solid fa-circle-play"></i>
+                    <span>بدء الاختبار</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== المحتوى الرئيسي ==================== -->
+    <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-7 space-y-8 flex-1">
+
+        <!-- بطاقة بيانات الطالبة وتوضيح الحروف الساكنة وحروف العلة -->
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200 space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                    <label for="student-name" class="block text-xs font-extrabold text-slate-700 mb-1.5">اسم الطالبة:</label>
+                    <input id="student-name" type="text" placeholder="اكتبي اسمكِ هنا..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-indigo-600 outline-none text-sm font-semibold">
+                </div>
+                <div>
+                    <label for="student-class" class="block text-xs font-extrabold text-slate-700 mb-1.5">الصف / الشعبة:</label>
+                    <input id="student-class" type="text" placeholder="مثال: الرابع 1 / Grade 4" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-indigo-600 outline-none text-sm font-semibold">
+                </div>
+            </div>
+
+            <!-- توضيح حروف العلة والحروف الساكنة -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+                <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-4 space-y-1.5">
+                    <h3 class="font-black text-amber-950 text-sm sm:text-base">
+                        حروف العلة الخمسة (Vowels)
+                    </h3>
+                    <p class="en-text font-extrabold text-base text-indigo-800 bg-white px-3 py-1.5 rounded-xl border border-amber-200 inline-block">
+                        a - e - i - o - u
+                    </p>
+                    <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                        هي <strong>5 حروف فقط</strong> في اللغة الإنجليزية، وتُشبه حركات المدّ والصوت.
+                    </p>
+                </div>
+
+                <div class="bg-slate-100/90 border border-slate-300 rounded-2xl p-4 space-y-1.5">
+                    <h3 class="font-black text-slate-900 text-sm sm:text-base">
+                        ما هي الحروف الساكنة؟ (Consonant Letters)
+                    </h3>
+                    <p class="en-text font-bold text-xs text-slate-800 bg-white px-3 py-2 rounded-xl border border-slate-200 leading-relaxed">
+                        b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
+                    </p>
+                    <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                        هي <strong>بقية حروف اللغة الإنجليزية (21 حرفاً)</strong> غير حروف العلة الخمسة (مثل <span class="en-text font-bold">d, r, t, p, l, n, m, s</span>).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 1. زمن الماضي البسيط (Past Simple Tense) ==================== -->
+        <section id="past-simple-section" class="bg-white rounded-3xl p-5 sm:p-7 shadow-sm border border-slate-200 space-y-6">
+            <div class="border-b border-slate-200 pb-4">
+                <span class="text-xs font-black bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">القاعدة الأولى</span>
+                <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">
+                    زمن الماضي البسيط (Past Simple Tense)
+                </h2>
+                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                    نستخدم الماضي البسيط للحديث عن حدث وقع وانتهى في الماضي، ومن الكلمات الدالة عليه:
+                    <span class="en-text font-bold text-indigo-800">yesterday, last week, last month, last year, last night, years ago</span>.
+                </p>
+            </div>
+
+            <!-- قواعد إضافة -ed / -d / مضاعفة الحرف الأخير -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 flex flex-col justify-between space-y-3">
+                    <div>
+                        <h3 class="font-black text-indigo-900 text-base mb-1">القاعدة العامة (+ed)</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            نضيف <span class="en-text font-bold">-ed</span> إلى نهاية أغلب الأفعال المنتظمة في الماضي.
+                        </p>
+                    </div>
+                    <div class="space-y-2">
+                        <p class="text-[11px] font-black text-indigo-800 bg-indigo-50 px-2.5 py-1 rounded-lg">أولاً: أمثلة الكلمات (بشكل عمودي مع الأسهم)</p>
+                        <div class="word-step-list">
+                            <div class="word-step-item">
+                                <p class="word-step-flow">watch ➔ +ed ➔ watched</p>
+                                <p class="word-step-ar">يشاهد ← شاهد</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">clean ➔ +ed ➔ cleaned</p>
+                                <p class="word-step-ar">ينظف ← نظّف</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">jump ➔ +ed ➔ jumped</p>
+                                <p class="word-step-ar">يقفز ← قفز</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">paint ➔ +ed ➔ painted</p>
+                                <p class="word-step-ar">يرسم/يلوّن ← رسم/لوّن</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">help ➔ +ed ➔ helped</p>
+                                <p class="word-step-ar">يساعد ← ساعد</p>
+                            </div>
+                        </div>
+                        <p class="text-[11px] font-black text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded-lg">ثانياً: أمثلة الجمل</p>
+                        <div class="example-card">
+                            <p class="example-en">I watched cartoons on TV yesterday.</p>
+                            <p class="example-ar">شاهدتُ رسوماً متحركة على التلفاز أمس.</p>
+                        </div>
+                        <div class="example-card">
+                            <p class="example-en">They put up decorations last night.</p>
+                            <p class="example-ar">علّقوا الزينة الليلة الماضية.</p>
+                        </div>
+                        <div class="example-card">
+                            <p class="example-en">Sarah helped her mother prepare lunch.</p>
+                            <p class="example-ar">ساعدت سارة والدتها في تحضير الغداء.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 flex flex-col justify-between space-y-3">
+                    <div>
+                        <h3 class="font-black text-indigo-900 text-base mb-1">إذا انتهى الفعل بحرف (-e)</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            إذا كان الفعل منتهياً أصلاً بحرف <span class="en-text font-bold">e</span> نضيف حرف <span class="en-text font-bold">d</span> فقط.
+                        </p>
+                    </div>
+                    <div class="space-y-2">
+                        <p class="text-[11px] font-black text-indigo-800 bg-indigo-50 px-2.5 py-1 rounded-lg">أولاً: أمثلة الكلمات (بشكل عمودي مع الأسهم)</p>
+                        <div class="word-step-list">
+                            <div class="word-step-item">
+                                <p class="word-step-flow">close ➔ +d ➔ closed</p>
+                                <p class="word-step-ar">يغلق ← أغلق</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">celebrate ➔ +d ➔ celebrated</p>
+                                <p class="word-step-ar">يحتفل ← احتفل</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">dance ➔ +d ➔ danced</p>
+                                <p class="word-step-ar">يرقص ← رقص</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">like ➔ +d ➔ liked</p>
+                                <p class="word-step-ar">يحب ← أحبّ</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">arrive ➔ +d ➔ arrived</p>
+                                <p class="word-step-ar">يصل ← وصل</p>
+                            </div>
+                        </div>
+                        <p class="text-[11px] font-black text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded-lg">ثانياً: أمثلة الجمل</p>
+                        <div class="example-card">
+                            <p class="example-en">We closed the door before leaving.</p>
+                            <p class="example-ar">أغلقنا الباب قبل المغادرة.</p>
+                        </div>
+                        <div class="example-card">
+                            <p class="example-en">She celebrated Eid with her family.</p>
+                            <p class="example-ar">هي احتفلت بالعيد مع عائلتها.</p>
+                        </div>
+                        <div class="example-card">
+                            <p class="example-en">They arrived on Friday evening.</p>
+                            <p class="example-ar">وصلوا مساء يوم الجمعة.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 flex flex-col justify-between space-y-3">
+                    <div>
+                        <h3 class="font-black text-indigo-900 text-base mb-1">مضاعفة الحرف الأخير (x2)</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            إذا انتهى الفعل بحرف ساكن يسبقه <strong>حرف علة واحد فقط</strong> نكرر الحرف الأخير ثم نضيف <span class="en-text font-bold">-ed</span>.
+                        </p>
+                    </div>
+                    <div class="space-y-2">
+                        <p class="text-[11px] font-black text-indigo-800 bg-indigo-50 px-2.5 py-1 rounded-lg">أولاً: أمثلة الكلمات (بشكل عمودي مع الأسهم)</p>
+                        <div class="word-step-list">
+                            <div class="word-step-item">
+                                <p class="word-step-flow">stop ➔ +p+ed ➔ stopped</p>
+                                <p class="word-step-ar">يتوقف ← توقف</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">travel ➔ +l+ed ➔ travelled</p>
+                                <p class="word-step-ar">يسافر ← سافر</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">clap ➔ +p+ed ➔ clapped</p>
+                                <p class="word-step-ar">يصفق ← صفق</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">plan ➔ +n+ed ➔ planned</p>
+                                <p class="word-step-ar">يخطط ← خطط</p>
+                            </div>
+                            <div class="word-step-item">
+                                <p class="word-step-flow">chat ➔ +t+ed ➔ chatted</p>
+                                <p class="word-step-ar">يتحدث ← تحدّث</p>
+                            </div>
+                        </div>
+                        <p class="text-[11px] font-black text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded-lg">ثانياً: أمثلة الجمل</p>
+                        <div class="example-card">
+                            <p class="example-en">The bus stopped early this morning.</p>
+                            <p class="example-ar">توقفت الحافلة مبكراً هذا الصباح.</p>
+                        </div>
+                        <div class="example-card">
+                            <p class="example-en">They travelled to Bahrain last month.</p>
+                            <p class="example-ar">هم سافروا إلى البحرين الشهر الماضي.</p>
+                        </div>
+                        <div class="example-card">
+                            <p class="example-en">We planned a fun picnic yesterday.</p>
+                            <p class="example-ar">خططنا لنزهة ممتعة أمس.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الأشكال الثلاثة للجملة في الماضي البسيط -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4 space-y-2.5">
+                    <h3 class="font-black text-emerald-950 text-sm sm:text-base">1. الجملة المثبتة (Affirmative)</h3>
+                    <p class="en-text text-xs font-extrabold bg-white px-3 py-2 rounded-xl border border-emerald-200 text-emerald-900">
+                        Subject + Verb (past) + Object
+                    </p>
+                    <p class="text-[11px] font-black text-indigo-800 bg-indigo-50 px-2.5 py-1 rounded-lg">أولاً: أمثلة الكلمات (بشكل عمودي مع الأسهم)</p>
+                    <div class="word-step-list">
+                        <div class="word-step-item">
+                            <p class="word-step-flow">play ➔ +ed ➔ played</p>
+                            <p class="word-step-ar">يلعب ← لعب</p>
+                        </div>
+                        <div class="word-step-item">
+                            <p class="word-step-flow">wear ➔ wore</p>
+                            <p class="word-step-ar">يرتدي ← ارتدى</p>
+                        </div>
+                        <div class="word-step-item">
+                            <p class="word-step-flow">go ➔ went</p>
+                            <p class="word-step-ar">يذهب ← ذهب</p>
+                        </div>
+                        <div class="word-step-item">
+                            <p class="word-step-flow">see ➔ saw</p>
+                            <p class="word-step-ar">يرى ← رأى</p>
+                        </div>
+                    </div>
+                    <p class="text-[11px] font-black text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded-lg">ثانياً: أمثلة الجمل</p>
+                    <div class="example-card">
+                        <p class="example-en">He played football last weekend.</p>
+                        <
